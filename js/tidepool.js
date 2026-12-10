@@ -1,0 +1,1 @@
+export function water(c,t){for(let i=0;i<12;i++){let x=i*100+Math.sin(t+i)*8;c.fillStyle=i%2?'#176d7b':'#15576e';c.beginPath();c.ellipse(x,585,72,30,0,0,7);c.fill();c.strokeStyle='#78d8d088';c.beginPath();c.ellipse(x,585,50+Math.sin(t+i)*4,15,0,0,7);c.stroke();}}
