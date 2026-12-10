@@ -1,0 +1,1 @@
+export const CFG={width:1120,height:640,bonus:9};
