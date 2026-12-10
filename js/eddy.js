@@ -1,0 +1,1 @@
+import{s}from'./gameState.js';export function hazards(dt){s.elapsed+=dt;if(s.level===2){s.fog=Math.min(1,Math.max(0,(s.elapsed-15)/55));let p=Math.sin(s.elapsed*2.2);s.torque=Math.min(100,Math.max(8,s.torque+(p>.82?dt*20:-dt*2.8)));if(p>.96)s.message='BACKSPIN SPIKE · Keep moving!';}}
