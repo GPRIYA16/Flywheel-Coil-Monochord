@@ -1,0 +1,1 @@
+export const levels={1:{name:'CALM TURBINE PIT',goal:2,targets:[[2,1],[3,2]]},2:{name:'FOG & BACKSPIN',goal:3,targets:[[3,1],[5,3],[2,3]]}};
