@@ -1,0 +1,1 @@
+import{s}from'./gameState.js';export function ratioError(){let left=s.x,right=1-s.x;return Math.abs(left/right-s.target[0]/s.target[1]);}export const aligned=()=>ratioError()<.055;
