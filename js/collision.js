@@ -1,0 +1,1 @@
+export function near(a,b,t=45){return Math.abs(a-b)<t;}
