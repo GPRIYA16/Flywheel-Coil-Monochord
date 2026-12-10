@@ -1,0 +1,1 @@
+import{s}from'./gameState.js';export function move(dx){s.x=Math.max(.08,Math.min(.92,s.x+dx));}export function drag(x){s.x=Math.max(.08,Math.min(.92,(x-170)/780));}
